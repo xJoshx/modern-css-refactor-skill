@@ -1,0 +1,4 @@
+interface:
+  display_name: "Modern CSS Refactor"
+  short_description: "Audit and modernize legacy CSS"
+  default_prompt: "Use $modern-css-refactor to audit this project for legacy CSS patterns and refactor safe matches to modern native CSS."
